@@ -1,5 +1,5 @@
 <h1 align="center">Hallo, I'm Ysa!</h1>
-<h3 align="center">An Information Systems Sophomore specializing in UI/UX design and systems analysis.</h3>
+<h3 align="center">An Information Systems Sophomore specializing in UI/UX design & Systems Analysis and Design.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=ysa-on-designs&label=Profile%20views&color=af38ff&style=flat" alt="ysa-on-designs" /> </p>
 
